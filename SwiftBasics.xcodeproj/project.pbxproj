@@ -20,6 +20,7 @@
 
 /* Begin PBXFileReference section */
 		EE587A642EF5AFD100C756AC /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		EE5E6D7F2EF5DB3E007EA340 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		EE9694002EF5995A005DBEA7 /* SwiftBasics */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = SwiftBasics; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -45,6 +46,7 @@
 		EE9693F72EF5995A005DBEA7 = {
 			isa = PBXGroup;
 			children = (
+				EE5E6D7F2EF5DB3E007EA340 /* .gitignore */,
 				EE587A642EF5AFD100C756AC /* README.md */,
 				EE9694022EF5995A005DBEA7 /* SwiftBasics */,
 				EE9694012EF5995A005DBEA7 /* Products */,
