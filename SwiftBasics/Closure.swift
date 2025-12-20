@@ -16,3 +16,7 @@ let concatenate2 = { (s1: String, s2: String) in
 func hof(closure: () -> Void) {
     closure()
 }
+
+func hof(data: String, closure: (String) -> Void) {
+    closure(data)
+}

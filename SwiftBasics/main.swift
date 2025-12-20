@@ -51,6 +51,47 @@ assert(removed)
 /* Closure */
 separator("Closure")
 print(concatenate("Hell", "o"))
+hof(data: "World") {
+    print($0)
+}
 hof {
     print("a call from closure")
+}
+
+/* Protocol */
+separator("Protocol")
+let stringRepo = StringRepository()
+
+for i in 1...5 {
+    _ = stringRepo.insert("data \(i)")
+}
+
+_ = stringRepo.remove("data 3")
+
+stringRepo.getAll().forEach {
+    print($0)
+}
+
+/* Extension */
+let scheduler = Scheduler()
+let operation = {
+    return true
+}
+let errorOperation: () throws -> Bool = {
+    throw NSError(domain: "main", code: 99)
+}
+
+assert(scheduler.scheduleIn10Minutes(operation))
+assert((try? scheduler.scheduleIn10Minutes(errorOperation)) == nil)
+
+/* Enum */
+separator("Enum")
+var res = Result.success(data: (payload: "data", code: 200))
+res = .error(error: NSError(domain: "main", code: 400))
+
+switch res {
+case .success(let data):
+    print("data: \(data)")
+case .error(let err):
+    print("error: \(err)")
 }
